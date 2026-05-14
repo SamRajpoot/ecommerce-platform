@@ -1,0 +1,5 @@
+IF DB_ID(N'EcommerceDb') IS NULL
+BEGIN
+    CREATE DATABASE EcommerceDb;
+END
+GO

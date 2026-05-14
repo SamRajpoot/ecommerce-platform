@@ -1,0 +1,8 @@
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Ecommerce.Api.Tests
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_Ecommerce.Api.Tests
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\obj\Debug\net8.0\Ecommerce.Api.Tests.csproj.AssemblyReference.cache
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\obj\Debug\net8.0\Ecommerce.Api.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\obj\Debug\net8.0\Ecommerce.Api.Tests.AssemblyInfoInputs.cache
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\obj\Debug\net8.0\Ecommerce.Api.Tests.AssemblyInfo.cs
+C:\Users\gps\Desktop\Mobile Applictaions\ecommerce-platform\tests\Ecommerce.Api.Tests\obj\Debug\net8.0\Ecommerce.Api.Tests.csproj.CoreCompileInputs.cache
